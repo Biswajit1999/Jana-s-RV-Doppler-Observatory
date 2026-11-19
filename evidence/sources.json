@@ -1,0 +1,66 @@
+{
+  "project": "Jana’s RV Doppler Observatory",
+  "repository": "https://github.com/Biswajit1999/Jana-s-RV-Doppler-Observatory",
+  "files": [
+    {
+      "label": "Catalog metadata",
+      "path": "data/catalog-metadata.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Observational integrity",
+      "path": "data/observational-integrity.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Rv planets",
+      "path": "data/rv-planets.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Interface quality audit",
+      "path": "research/interface-quality-audit.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Rv library quality audit",
+      "path": "research/rv-library-quality-audit.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Rv library quality audit",
+      "path": "research/rv-library-quality-audit.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "14 Her RV",
+      "path": "sample_data/rv_library/data/14_Her_RV.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "16 Cyg B RV",
+      "path": "sample_data/rv_library/data/16_Cyg_B_RV.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "47 UMa RV",
+      "path": "sample_data/rv_library/data/47_UMa_RV.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "51 Peg RV",
+      "path": "sample_data/rv_library/data/51_Peg_RV.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "55 Cnc RV",
+      "path": "sample_data/rv_library/data/55_Cnc_RV.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "61 Vir RV",
+      "path": "sample_data/rv_library/data/61_Vir_RV.csv",
+      "role": "Data and provenance"
+    }
+  ]
+}

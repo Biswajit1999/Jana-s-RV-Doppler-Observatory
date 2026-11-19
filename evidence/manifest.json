@@ -1,0 +1,515 @@
+{
+  "schema": 1,
+  "project": "Jana’s RV Doppler Observatory",
+  "repository": "https://github.com/Biswajit1999/Jana-s-RV-Doppler-Observatory",
+  "files": [
+    {
+      "label": "Catalog metadata",
+      "path": "data/catalog-metadata.json",
+      "role": "Data and provenance",
+      "bytes": 988,
+      "sha256": "dd2af5ccad239df9304cd6d97920e0bba420c8a3355e9e359ed2356420f39c69",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "source",
+        "service",
+        "endpoint",
+        "table",
+        "retrieved_utc_date",
+        "query",
+        "qualifying_rows_at_retrieval"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Observational integrity",
+      "path": "data/observational-integrity.json",
+      "role": "Data and provenance",
+      "bytes": 11436,
+      "sha256": "587d8a18443e25a8b600778870aeb2aa9a1abb7872fba624f93eb67a23fceae9",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "format",
+        "status",
+        "integrity_fingerprint",
+        "products",
+        "checks",
+        "warnings"
+      ],
+      "arrays": {
+        "checks": 18,
+        "warnings": 3
+      }
+    },
+    {
+      "label": "Rv planets",
+      "path": "data/rv-planets.json",
+      "role": "Data and provenance",
+      "bytes": 849452,
+      "sha256": "9ad4937867c4c629531f85c312d38fdeeb6136b54dbc52ed181ba9b1c2b75900",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "records": 2000,
+      "fields": [
+        "pl_name",
+        "hostname",
+        "pl_orbper",
+        "pl_rvamp",
+        "pl_orbeccen",
+        "pl_bmassj",
+        "sy_dist"
+      ]
+    },
+    {
+      "label": "Interface quality audit",
+      "path": "research/interface-quality-audit.json",
+      "role": "Data and provenance",
+      "bytes": 2034,
+      "sha256": "10050a678ada2519d9f8756ba8f1f856106aa69280969b48533a786382b27660",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schema_version",
+        "release",
+        "generated_at",
+        "methodology",
+        "palette_contrast",
+        "checks",
+        "summary"
+      ],
+      "arrays": {
+        "palette_contrast": 6,
+        "checks": 11
+      }
+    },
+    {
+      "label": "Rv library quality audit",
+      "path": "research/rv-library-quality-audit.csv",
+      "role": "Data and provenance",
+      "bytes": 49217,
+      "sha256": "7b1a056ce4da435559d0cbb4d82b7729674d58dd0696412fc7fde349cf11ce9e",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 250,
+      "columns": 20,
+      "headers": [
+        "target_file",
+        "sha256",
+        "rows",
+        "valid_rows",
+        "invalid_rows",
+        "nonpositive_error_rows",
+        "exact_duplicate_rows"
+      ],
+      "preview": [
+        [
+          "14_Her_RV.csv",
+          "542d6256d488844005ae728010c6b874cba5d3b46a4a3037581bb08cb0fe676b",
+          "1227",
+          "1227",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "16_Cyg_B_RV.csv",
+          "7a9a242ab5481261152d6f663ff9ce7940c623a6e5189a7b04dbbfdd9cb249c0",
+          "1390",
+          "1390",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "47_UMa_RV.csv",
+          "e9f0e6406d090d7d285d54031ec064c9a8d04f1eea3629f76abad29b9380b32a",
+          "1645",
+          "1645",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "51_Peg_RV.csv",
+          "74869e3cac4bcd600deff232eb78cbfd5f00cdc2a96b9f3b8cfc5ec45d462e86",
+          "2205",
+          "2205",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "label": "Rv library quality audit",
+      "path": "research/rv-library-quality-audit.json",
+      "role": "Data and provenance",
+      "bytes": 266630,
+      "sha256": "9c98fb3c55d4e2d1a38f8f42476f4716b27c19cf573684268711648228fc8b61",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "schema",
+        "release",
+        "research_question",
+        "hypothesis",
+        "decision_rule",
+        "index_targets",
+        "audited_files"
+      ],
+      "arrays": {
+        "records": 250
+      }
+    },
+    {
+      "label": "14 Her RV",
+      "path": "sample_data/rv_library/data/14_Her_RV.csv",
+      "role": "Data and provenance",
+      "bytes": 141413,
+      "sha256": "542d6256d488844005ae728010c6b874cba5d3b46a4a3037581bb08cb0fe676b",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1227,
+      "columns": 12,
+      "headers": [
+        "BJD",
+        "RV",
+        "RV_ERR",
+        "INSTRUMENT",
+        "TARGET",
+        "ARCHIVE",
+        "SOURCE_FILE"
+      ],
+      "preview": [
+        [
+          "2449464.5956",
+          "-13782.0",
+          "8.0",
+          "DACE",
+          "14 Her",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2449464.5956",
+          "-13761.4",
+          "7.5591640505893105",
+          "DACE",
+          "14 Her",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2449531.4302",
+          "-13751.0",
+          "7.0",
+          "DACE",
+          "14 Her",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2449531.4302",
+          "-13735.9",
+          "6.721292592472471",
+          "DACE",
+          "14 Her",
+          "DACE_PUBLIC",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "16 Cyg B RV",
+      "path": "sample_data/rv_library/data/16_Cyg_B_RV.csv",
+      "role": "Data and provenance",
+      "bytes": 163317,
+      "sha256": "7a9a242ab5481261152d6f663ff9ce7940c623a6e5189a7b04dbbfdd9cb249c0",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1390,
+      "columns": 12,
+      "headers": [
+        "BJD",
+        "RV",
+        "RV_ERR",
+        "INSTRUMENT",
+        "TARGET",
+        "ARCHIVE",
+        "SOURCE_FILE"
+      ],
+      "preview": [
+        [
+          "2446957.926",
+          "30.7",
+          "16.1003",
+          "DACE",
+          "16 Cyg B",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2446957.926",
+          "26.53",
+          "16.1",
+          "DACE",
+          "16 Cyg B",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2447046.7669",
+          "31.99",
+          "9.566",
+          "DACE",
+          "16 Cyg B",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2447046.7669",
+          "27.81",
+          "9.57",
+          "DACE",
+          "16 Cyg B",
+          "DACE_PUBLIC",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "47 UMa RV",
+      "path": "sample_data/rv_library/data/47_UMa_RV.csv",
+      "role": "Data and provenance",
+      "bytes": 189263,
+      "sha256": "e9f0e6406d090d7d285d54031ec064c9a8d04f1eea3629f76abad29b9380b32a",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1645,
+      "columns": 12,
+      "headers": [
+        "BJD",
+        "RV",
+        "RV_ERR",
+        "INSTRUMENT",
+        "TARGET",
+        "ARCHIVE",
+        "SOURCE_FILE"
+      ],
+      "preview": [
+        [
+          "2446959.737",
+          "-60.48",
+          "14.0",
+          "DACE",
+          "47 UMa",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2446959.7372",
+          "-47.75",
+          "13.9986",
+          "DACE",
+          "47 UMa",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2446959.7372",
+          "-66.66",
+          "14.0",
+          "DACE",
+          "47 UMa",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2447194.908",
+          "-52.43",
+          "12.8644",
+          "DACE",
+          "47 UMa",
+          "DACE_PUBLIC",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "51 Peg RV",
+      "path": "sample_data/rv_library/data/51_Peg_RV.csv",
+      "role": "Data and provenance",
+      "bytes": 261192,
+      "sha256": "74869e3cac4bcd600deff232eb78cbfd5f00cdc2a96b9f3b8cfc5ec45d462e86",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 2205,
+      "columns": 12,
+      "headers": [
+        "BJD",
+        "RV",
+        "RV_ERR",
+        "INSTRUMENT",
+        "TARGET",
+        "ARCHIVE",
+        "SOURCE_FILE"
+      ],
+      "preview": [
+        [
+          "2449610.5268",
+          "-33246.0",
+          "8.679706337980196",
+          "DACE",
+          "51 Peg",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2449610.5268",
+          "-33258.0",
+          "9.0",
+          "DACE",
+          "51 Peg",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2449612.4657",
+          "-33213.0",
+          "8.547018844028328",
+          "DACE",
+          "51 Peg",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2449612.4657",
+          "-33225.0",
+          "9.0",
+          "DACE",
+          "51 Peg",
+          "DACE_PUBLIC",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "55 Cnc RV",
+      "path": "sample_data/rv_library/data/55_Cnc_RV.csv",
+      "role": "Data and provenance",
+      "bytes": 459430,
+      "sha256": "656e1c47be80c4965e0c3ff96f963934cc986b999ef57ed5484c7c87b1e81a2a",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 3918,
+      "columns": 12,
+      "headers": [
+        "BJD",
+        "RV",
+        "RV_ERR",
+        "INSTRUMENT",
+        "TARGET",
+        "ARCHIVE",
+        "SOURCE_FILE"
+      ],
+      "preview": [
+        [
+          "2447578.73",
+          "18.57",
+          "9.7",
+          "DACE",
+          "55 Cnc",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2447578.73",
+          "26.76",
+          "9.7",
+          "DACE",
+          "55 Cnc",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2447578.73",
+          "7.24",
+          "9.6971",
+          "DACE",
+          "55 Cnc",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2447847.0437",
+          "-3.18",
+          "8.38",
+          "DACE",
+          "55 Cnc",
+          "DACE_PUBLIC",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "61 Vir RV",
+      "path": "sample_data/rv_library/data/61_Vir_RV.csv",
+      "role": "Data and provenance",
+      "bytes": 395128,
+      "sha256": "0341f0edfd5ca20d5fed599cf431fb0f4c3fb0c32ffc9948c62e7317962be37f",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 3216,
+      "columns": 12,
+      "headers": [
+        "BJD",
+        "RV",
+        "RV_ERR",
+        "INSTRUMENT",
+        "TARGET",
+        "ARCHIVE",
+        "SOURCE_FILE"
+      ],
+      "preview": [
+        [
+          "2444655.009",
+          "46.7",
+          "18.0",
+          "DACE",
+          "61 Vir",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2444687.01",
+          "125.6",
+          "26.6",
+          "DACE",
+          "61 Vir",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2444687.976",
+          "35.6",
+          "14.4",
+          "DACE",
+          "61 Vir",
+          "DACE_PUBLIC",
+          ""
+        ],
+        [
+          "2444745.922",
+          "-8.9",
+          "22.3",
+          "DACE",
+          "61 Vir",
+          "DACE_PUBLIC",
+          ""
+        ]
+      ]
+    }
+  ]
+}
