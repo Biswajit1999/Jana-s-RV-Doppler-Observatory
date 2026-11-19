@@ -136,3 +136,17 @@ The static site works on GitHub Pages. The optional FastAPI backend supports tar
 ## Citation and license
 
 Use [CITATION.cff](CITATION.cff) or cite the archived v4.1.0 release. Original code and documentation are MIT licensed.
+
+## Research evidence and downloads
+
+- [Download the machine-readable table profiles](evidence/table-profiles.json) for 7 archived tables. Open `table-evidence.html` from the checkout for the coverage chart.
+- Start with [Catalog metadata](data/catalog-metadata.json), [Observational integrity](data/observational-integrity.json), [Rv planets](data/rv-planets.json).
+
+Run these commands from the repository root to rebuild the published evidence.
+
+```sh
+python scripts/evidence_catalog.py
+python scripts/render_evidence_page.py
+python scripts/profile_evidence_tables.py
+python scripts/render_table_profiles.py
+```
