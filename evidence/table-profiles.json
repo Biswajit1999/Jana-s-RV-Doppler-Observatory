@@ -1,0 +1,794 @@
+{
+  "schema": 1,
+  "project": "Jana’s RV Doppler Observatory",
+  "tables": [
+    {
+      "path": "research/rv-library-quality-audit.csv",
+      "label": "Rv library quality audit",
+      "role": "Data and provenance",
+      "rows": 250,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "target_file",
+          "blank": 0,
+          "text": 250,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "sha256",
+          "blank": 0,
+          "text": 250,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 192.0,
+          "maximum": 9021.0
+        },
+        {
+          "name": "valid_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 192.0,
+          "maximum": 9021.0
+        },
+        {
+          "name": "invalid_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "name": "nonpositive_error_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "name": "exact_duplicate_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "name": "exact_duplicate_fraction",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "name": "repeated_epoch_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 2702.0
+        },
+        {
+          "name": "repeated_epoch_fraction",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 0.9818181818181818
+        },
+        {
+          "name": "conflicting_epoch_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 2702.0
+        },
+        {
+          "name": "reference_count",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 11.0
+        },
+        {
+          "name": "instrument_count",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 1.0,
+          "maximum": 1.0
+        },
+        {
+          "name": "provenance_confounded",
+          "blank": 0,
+          "text": 250,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "untraceable_rows",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "name": "rv_full_span",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 11.34875769054,
+          "maximum": 100302930.02530959
+        },
+        {
+          "name": "rv_robust_90pct_span",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 6.83343142437,
+          "maximum": 100061531.67528103
+        },
+        {
+          "name": "full_to_robust_span_ratio",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 1.0000014957596932,
+          "maximum": 5165501.832874227
+        },
+        {
+          "name": "median_uncertainty",
+          "blank": 0,
+          "text": 0,
+          "finite": 250,
+          "nonfinite": 0,
+          "minimum": 0.313081574588982,
+          "maximum": 280.0
+        },
+        {
+          "name": "inference_ready",
+          "blank": 0,
+          "text": 250,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "sample_data/rv_library/data/14_Her_RV.csv",
+      "label": "14 Her RV",
+      "role": "Data and provenance",
+      "rows": 1227,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "BJD",
+          "blank": 0,
+          "text": 0,
+          "finite": 1227,
+          "nonfinite": 0,
+          "minimum": 2449464.5956,
+          "maximum": 2458906.16484
+        },
+        {
+          "name": "RV",
+          "blank": 0,
+          "text": 0,
+          "finite": 1227,
+          "nonfinite": 0,
+          "minimum": -13927.7,
+          "maximum": 190.71
+        },
+        {
+          "name": "RV_ERR",
+          "blank": 0,
+          "text": 0,
+          "finite": 1227,
+          "nonfinite": 0,
+          "minimum": 0.6898,
+          "maximum": 60.95352207254961
+        },
+        {
+          "name": "INSTRUMENT",
+          "blank": 0,
+          "text": 1227,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "TARGET",
+          "blank": 0,
+          "text": 1227,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ARCHIVE",
+          "blank": 0,
+          "text": 1227,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_FILE",
+          "blank": 1227,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_NAME",
+          "blank": 1227,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE",
+          "blank": 0,
+          "text": 1227,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "RJD_ORIGINAL",
+          "blank": 0,
+          "text": 0,
+          "finite": 1227,
+          "nonfinite": 0,
+          "minimum": 49464.5956,
+          "maximum": 58906.16484
+        },
+        {
+          "name": "DATE_NIGHT",
+          "blank": 1227,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "REFERENCE",
+          "blank": 0,
+          "text": 1227,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "sample_data/rv_library/data/16_Cyg_B_RV.csv",
+      "label": "16 Cyg B RV",
+      "role": "Data and provenance",
+      "rows": 1390,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "BJD",
+          "blank": 0,
+          "text": 0,
+          "finite": 1390,
+          "nonfinite": 0,
+          "minimum": 2446957.926,
+          "maximum": 2458917.16912
+        },
+        {
+          "name": "RV",
+          "blank": 0,
+          "text": 0,
+          "finite": 1390,
+          "nonfinite": 0,
+          "minimum": -53.4,
+          "maximum": 83.23
+        },
+        {
+          "name": "RV_ERR",
+          "blank": 0,
+          "text": 0,
+          "finite": 1390,
+          "nonfinite": 0,
+          "minimum": 1.02,
+          "maximum": 24.17
+        },
+        {
+          "name": "INSTRUMENT",
+          "blank": 0,
+          "text": 1390,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "TARGET",
+          "blank": 0,
+          "text": 1390,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ARCHIVE",
+          "blank": 0,
+          "text": 1390,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_FILE",
+          "blank": 1390,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_NAME",
+          "blank": 1390,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE",
+          "blank": 0,
+          "text": 1390,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "RJD_ORIGINAL",
+          "blank": 0,
+          "text": 0,
+          "finite": 1390,
+          "nonfinite": 0,
+          "minimum": 46957.926,
+          "maximum": 58917.16912
+        },
+        {
+          "name": "DATE_NIGHT",
+          "blank": 1390,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "REFERENCE",
+          "blank": 0,
+          "text": 1390,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "sample_data/rv_library/data/47_UMa_RV.csv",
+      "label": "47 UMa RV",
+      "role": "Data and provenance",
+      "rows": 1645,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "BJD",
+          "blank": 0,
+          "text": 0,
+          "finite": 1645,
+          "nonfinite": 0,
+          "minimum": 2446959.737,
+          "maximum": 2458916.89469
+        },
+        {
+          "name": "RV",
+          "blank": 0,
+          "text": 0,
+          "finite": 1645,
+          "nonfinite": 0,
+          "minimum": -72.44,
+          "maximum": 11292.2
+        },
+        {
+          "name": "RV_ERR",
+          "blank": 0,
+          "text": 0,
+          "finite": 1645,
+          "nonfinite": 0,
+          "minimum": 0.98,
+          "maximum": 23.7818
+        },
+        {
+          "name": "INSTRUMENT",
+          "blank": 0,
+          "text": 1645,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "TARGET",
+          "blank": 0,
+          "text": 1645,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ARCHIVE",
+          "blank": 0,
+          "text": 1645,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_FILE",
+          "blank": 1645,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_NAME",
+          "blank": 1645,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE",
+          "blank": 0,
+          "text": 1645,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "RJD_ORIGINAL",
+          "blank": 0,
+          "text": 0,
+          "finite": 1645,
+          "nonfinite": 0,
+          "minimum": 46959.737,
+          "maximum": 58916.89469
+        },
+        {
+          "name": "DATE_NIGHT",
+          "blank": 1645,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "REFERENCE",
+          "blank": 0,
+          "text": 1645,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "sample_data/rv_library/data/51_Peg_RV.csv",
+      "label": "51 Peg RV",
+      "role": "Data and provenance",
+      "rows": 2205,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "BJD",
+          "blank": 0,
+          "text": 0,
+          "finite": 2205,
+          "nonfinite": 0,
+          "minimum": 2449610.5268,
+          "maximum": 2458852.68557
+        },
+        {
+          "name": "RV",
+          "blank": 0,
+          "text": 0,
+          "finite": 2205,
+          "nonfinite": 0,
+          "minimum": -33376.5,
+          "maximum": 132.82
+        },
+        {
+          "name": "RV_ERR",
+          "blank": 0,
+          "text": 0,
+          "finite": 2205,
+          "nonfinite": 0,
+          "minimum": 0.1120733031421,
+          "maximum": 58.8424308067864
+        },
+        {
+          "name": "INSTRUMENT",
+          "blank": 0,
+          "text": 2205,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "TARGET",
+          "blank": 0,
+          "text": 2205,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ARCHIVE",
+          "blank": 0,
+          "text": 2205,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_FILE",
+          "blank": 2205,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_NAME",
+          "blank": 2205,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE",
+          "blank": 0,
+          "text": 2205,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "RJD_ORIGINAL",
+          "blank": 0,
+          "text": 0,
+          "finite": 2205,
+          "nonfinite": 0,
+          "minimum": 49610.5268,
+          "maximum": 58852.68557
+        },
+        {
+          "name": "DATE_NIGHT",
+          "blank": 1807,
+          "text": 398,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "REFERENCE",
+          "blank": 398,
+          "text": 1807,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "sample_data/rv_library/data/55_Cnc_RV.csv",
+      "label": "55 Cnc RV",
+      "role": "Data and provenance",
+      "rows": 3918,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "BJD",
+          "blank": 0,
+          "text": 0,
+          "finite": 3918,
+          "nonfinite": 0,
+          "minimum": 2447578.73,
+          "maximum": 2459239.81402877
+        },
+        {
+          "name": "RV",
+          "blank": 0,
+          "text": 0,
+          "finite": 3918,
+          "nonfinite": 0,
+          "minimum": -159.35,
+          "maximum": 28931.4028017868
+        },
+        {
+          "name": "RV_ERR",
+          "blank": 0,
+          "text": 0,
+          "finite": 3918,
+          "nonfinite": 0,
+          "minimum": 0.139740204100904,
+          "maximum": 50.6622057305329
+        },
+        {
+          "name": "INSTRUMENT",
+          "blank": 0,
+          "text": 3918,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "TARGET",
+          "blank": 0,
+          "text": 3918,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ARCHIVE",
+          "blank": 0,
+          "text": 3918,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_FILE",
+          "blank": 3918,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_NAME",
+          "blank": 3918,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE",
+          "blank": 0,
+          "text": 3918,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "RJD_ORIGINAL",
+          "blank": 0,
+          "text": 0,
+          "finite": 3918,
+          "nonfinite": 0,
+          "minimum": 47578.73,
+          "maximum": 59239.8140287702
+        },
+        {
+          "name": "DATE_NIGHT",
+          "blank": 3367,
+          "text": 551,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "REFERENCE",
+          "blank": 551,
+          "text": 3367,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "sample_data/rv_library/data/61_Vir_RV.csv",
+      "label": "61 Vir RV",
+      "role": "Data and provenance",
+      "rows": 3216,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "BJD",
+          "blank": 0,
+          "text": 0,
+          "finite": 3216,
+          "nonfinite": 0,
+          "minimum": 2444655.009,
+          "maximum": 2459433.45206215
+        },
+        {
+          "name": "RV",
+          "blank": 0,
+          "text": 0,
+          "finite": 3216,
+          "nonfinite": 0,
+          "minimum": -8460.0,
+          "maximum": 125.6
+        },
+        {
+          "name": "RV_ERR",
+          "blank": 0,
+          "text": 0,
+          "finite": 3216,
+          "nonfinite": 0,
+          "minimum": 0.0902706959804401,
+          "maximum": 320.0
+        },
+        {
+          "name": "INSTRUMENT",
+          "blank": 0,
+          "text": 3216,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "TARGET",
+          "blank": 0,
+          "text": 3216,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "ARCHIVE",
+          "blank": 0,
+          "text": 3216,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_FILE",
+          "blank": 3216,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE_NAME",
+          "blank": 3216,
+          "text": 0,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "SOURCE",
+          "blank": 0,
+          "text": 3216,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "RJD_ORIGINAL",
+          "blank": 0,
+          "text": 0,
+          "finite": 3216,
+          "nonfinite": 0,
+          "minimum": 44655.009,
+          "maximum": 59433.45206215
+        },
+        {
+          "name": "DATE_NIGHT",
+          "blank": 1888,
+          "text": 1328,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "REFERENCE",
+          "blank": 1328,
+          "text": 1888,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}
